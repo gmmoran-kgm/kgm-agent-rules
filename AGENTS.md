@@ -1,0 +1,55 @@
+# kgm-agent-rules
+
+The standing instruction file that Claude Code reads for every repository on this
+machine, and the templates for starting a new repository.  It holds nothing else.
+
+`standing-instructions.md` in this repository is the canonical copy.  The file at
+`C:\Users\garre\.claude\CLAUDE.md` is a deployed copy of it.  Claude Code reads
+the deployed copy, so the deployed copy is what acts and this repository is what
+gets reviewed.
+
+## Structure
+
+- `standing-instructions.md` - the standing instructions.  Canonical.
+- `CLAUDE.md` - this repository's own thin layer, which imports its `AGENTS.md`.
+- `templates/AGENTS.md.template` - starting point for a new repository's ground rules.
+- `templates/CLAUDE.md.template` - starting point for a new repository's thin layer.
+- `tools/check-sync.ps1` - reports whether the deployed copy matches this one.
+- `tools/deploy.ps1` - overwrites the deployed copy from this one, then checks.
+
+The templates carry a `.template` extension so that no tool mistakes them for
+rules governing this repository.
+
+## Ground rules
+
+- Edit `standing-instructions.md` here, never the deployed copy.  An edit made to the deployed
+  copy is invisible to review and is overwritten by the next deploy.
+- Nothing in `standing-instructions.md` restates a rule that belongs in a repository.  A rule
+  that varies by repository belongs in that repository's `AGENTS.md`.
+- A rule added here takes effect only in a Claude Code session started after the
+  deploy.  The file is read at session start.
+
+## Order of operations
+
+1. Edit `standing-instructions.md` in this repository.
+2. Commit.
+3. Deploy.
+4. Start a new Claude Code session.
+
+## Verification
+
+    powershell -ExecutionPolicy Bypass -File tools\check-sync.ps1
+
+A non-zero exit means the deployed copy and this repository disagree.  Resolve
+that before trusting either one.
+
+## Push policy
+
+Never push.  Garrett pushes.  Commit and stop.
+
+## Do not
+
+- Edit `C:\Users\garre\.claude\CLAUDE.md` by hand.
+- Add a repository-specific rule to `standing-instructions.md`.
+- Add project state, status, or progress to any file here.  State goes stale, and
+  a rule file is read as authoritative.

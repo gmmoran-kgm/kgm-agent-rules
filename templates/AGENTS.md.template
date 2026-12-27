@@ -1,0 +1,73 @@
+# <repository-name>
+
+<One or two sentences: what this repository holds, and what it does not.>
+
+<If the repository has a single authoritative artifact, say so here and say what
+is derived from it.  Name every derived file and state that it is never edited
+by hand.>
+
+## Ground rules
+
+<Rules specific to this repository.  Standing rules that apply everywhere are in
+C:\Users\garre\.claude\CLAUDE.md and are not repeated here.  Typical content:
+what to start from, what must never be run, what cannot be regenerated, which
+command can lose real work.>
+
+- Always start from the committed <artifact>, never from a regenerated copy.
+- <Never run <script> against an existing <artifact>.  State why, and what it
+  would destroy.>
+
+## Structure
+
+<The files and directories, with one line each saying what they are for.  A
+reader who has never opened the repository should be able to find things.>
+
+## Verification
+
+<The checks that must pass, as runnable commands, with the expected output.
+State what a pass does and does not prove.>
+
+    python <check script> .          # expected output
+
+<Any check that is installed as a commit hook:>
+
+    cp tools/pre-commit .git/hooks/pre-commit
+
+<The override, if one exists, and what it skips.>
+
+## Things that are easy to get wrong
+
+<The highest-value section in the file.  Each entry is a specific trap, with the
+consequence of falling into it.  Prefer a dated incident over a general warning.
+This section is written from experience, not from imagination, so it starts
+short and grows.>
+
+## Committing
+
+<The order of operations for this repository, as numbered steps, including any
+manual step that must happen before a commit is valid.>
+
+1. <Build or edit.>
+2. <Any manual step, such as opening and saving in Excel.>
+3. <Run the check.>
+4. <Commit that file.>
+
+## Push policy
+
+<State it explicitly.  One of:>
+
+- Push at the end of each session.  GitHub is the only backup for this code.
+- Never push.  Garrett pushes.  Commit and stop.
+- <Repository-specific, for example pushing branch and tag separately.>
+
+<If this repository has a manual step before a commit is valid, the agent never
+pushes.>
+
+## Do not
+
+<Hard prohibitions, each with its reason.  Anything already in the global file
+belongs there, not here.>
+
+- <Write to the read-only source tree, naming the path.>
+- <Commit anything matching the ignore rules in .gitignore, naming any
+  exception.>
