@@ -10,6 +10,10 @@ Deploy:
 
     powershell -ExecutionPolicy Bypass -File tools\deploy.ps1
 
+Start a new repository from the templates:
+
+    powershell -ExecutionPolicy Bypass -File tools\new-repo.ps1 -Name <repo-name>
+
 Check that the deployed copy matches:
 
     powershell -ExecutionPolicy Bypass -File tools\check-sync.ps1

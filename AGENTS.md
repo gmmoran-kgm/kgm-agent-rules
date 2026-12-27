@@ -16,6 +16,7 @@ gets reviewed.
 - `templates/CLAUDE.md.template` - starting point for a new repository's thin layer.
 - `tools/check-sync.ps1` - reports whether the deployed copy matches this one.
 - `tools/deploy.ps1` - overwrites the deployed copy from this one, then checks.
+- `tools/new-repo.ps1` - creates a new repository folder from the templates.
 
 The templates carry a `.template` extension so that no tool mistakes them for
 rules governing this repository.
@@ -42,6 +43,19 @@ rules governing this repository.
 
 A non-zero exit means the deployed copy and this repository disagree.  Resolve
 that before trusting either one.
+
+## Starting a new repository
+
+    powershell -ExecutionPolicy Bypass -File tools\new-repo.ps1 -Name <repo-name>
+
+That creates the folder under `C:\github`, initializes it on `main`, sets the
+author identity from this repository so it is configured in one place, and copies
+both templates with the `.template` extension removed.  It commits nothing,
+because the templates are filled in first.  The script prints the remaining steps.
+
+This repository is not a GitHub template repository and should not be marked as
+one.  That feature copies the whole repository, which would put a second copy of
+`standing-instructions.md` and the deploy tools into every new project.
 
 ## Push policy
 
