@@ -97,6 +97,22 @@ outside what was discussed in this session.
 Before asking me a question, search the project documents and earlier chats.  I
 may have answered it already.
 
+## Project state
+
+Project state lives in C:\github\kgm-project-state, one file per project.  No rule
+file imports it with @, because a rule file is read at session start and treated as
+authoritative, and state goes stale.
+
+To find the file for the repository in front of you, open INDEX.md there and take
+the project whose front matter lists this repository's path.  Read it when the work
+turns on where a project stands, what has been decided, or what is open.
+
+Do not write to it.  A project file is written only from the project that owns it,
+and a Claude Code session belongs to no project.  Where a project file is wrong or
+out of date, report that and leave the file alone.
+
+Anything else done in that repository is governed by its own AGENTS.md.
+
 ## Scope of a change
 
 Write the smallest change that satisfies the request.  Do not add
