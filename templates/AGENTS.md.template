@@ -1,73 +1,57 @@
-# <repository-name>
+# {{REPO_NAME}}
 
-<One or two sentences: what this repository holds, and what it does not.>
+TODO: one or two sentences saying what this repository holds, and what it does not.
 
-<If the repository has a single authoritative artifact, say so here and say what
-is derived from it.  Name every derived file and state that it is never edited
-by hand.>
+TODO: if there is a single authoritative artifact, say so here, name every file
+derived from it, and state that a derived file is never edited by hand.  Delete
+these two lines if there is not.
 
 ## Ground rules
 
-<Rules specific to this repository.  Standing rules that apply everywhere are in
-C:\Users\garre\.claude\CLAUDE.md and are not repeated here.  Typical content:
-what to start from, what must never be run, what cannot be regenerated, which
-command can lose real work.>
+Standing rules that apply in every repository are in
+C:\Users\garre\.claude\CLAUDE.md and are not repeated here.  Where this file and
+that one disagree, this file wins.
 
-- Always start from the committed <artifact>, never from a regenerated copy.
-- <Never run <script> against an existing <artifact>.  State why, and what it
-  would destroy.>
+TODO: the rules specific to this repository.  What to start from.  What must never
+be run.  What cannot be regenerated.  Which single command can lose real work.
 
 ## Structure
 
-<The files and directories, with one line each saying what they are for.  A
-reader who has never opened the repository should be able to find things.>
+TODO: the files and directories, one line each, so that a reader who has never
+opened the repository can find things.
 
 ## Verification
 
-<The checks that must pass, as runnable commands, with the expected output.
-State what a pass does and does not prove.>
+TODO: the checks that must pass, written as runnable commands with their expected
+output, and what a pass does and does not prove.
 
     python <check script> .          # expected output
 
-<Any check that is installed as a commit hook:>
+TODO: any check installed as a commit hook, and the override if one exists.
 
     cp tools/pre-commit .git/hooks/pre-commit
 
-<The override, if one exists, and what it skips.>
-
 ## Things that are easy to get wrong
 
-<The highest-value section in the file.  Each entry is a specific trap, with the
-consequence of falling into it.  Prefer a dated incident over a general warning.
-This section is written from experience, not from imagination, so it starts
-short and grows.>
+Nothing recorded yet.  This section is written from experience, not from
+imagination, so it starts empty and grows.  Each entry names a dated incident, the
+specific trap, and what falling into it cost.
 
 ## Committing
 
-<The order of operations for this repository, as numbered steps, including any
-manual step that must happen before a commit is valid.>
-
-1. <Build or edit.>
-2. <Any manual step, such as opening and saving in Excel.>
-3. <Run the check.>
-4. <Commit that file.>
+TODO: the order of operations as numbered steps, including any manual step that
+must happen before a commit is valid, such as opening and saving a workbook in
+Excel.
 
 ## Push policy
 
-<State it explicitly.  One of:>
+Never push.  Garrett pushes.  Commit and stop.
 
-- Push at the end of each session.  GitHub is the only backup for this code.
-- Never push.  Garrett pushes.  Commit and stop.
-- <Repository-specific, for example pushing branch and tag separately.>
-
-<If this repository has a manual step before a commit is valid, the agent never
-pushes.>
+TODO: keep the line above unless this repository has no manual step gating a commit
+and GitHub is its only backup, in which case replace it with "Push at the end of
+each session" and state the reason.  Either way the reason is stated, not implied.
 
 ## Do not
 
-<Hard prohibitions, each with its reason.  Anything already in the global file
-belongs there, not here.>
-
-- <Write to the read-only source tree, naming the path.>
-- <Commit anything matching the ignore rules in .gitignore, naming any
-  exception.>
+TODO: hard prohibitions specific to this repository, each with its reason.
+Anything already in the machine-level file belongs there, not here.

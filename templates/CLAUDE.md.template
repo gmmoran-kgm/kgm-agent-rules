@@ -1,13 +1,1 @@
 @AGENTS.md
-
-## Claude Code specific
-
-<Only what differs for Claude Code.  Standing rules are in
-C:\Users\garre\.claude\CLAUDE.md.  Repository ground rules are in AGENTS.md.
-Keep this file under about ten lines.  Typical content is which diffs to show
-before committing, which check to run first, and which document to read before
-starting.>
-
-- Show the diff before any multi-file change to <path>.
-- Run <check> before committing a change to <file>.
-- Read <document> before <doing the thing it governs>.
