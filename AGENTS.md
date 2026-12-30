@@ -74,8 +74,8 @@ enforced block at the same time, and most of the rules that matter are both.
 
 A rule whose content varies by repository and that must also hold absolutely
 needs a hook that reads that repository's `AGENTS.md`, not one that hard-codes
-the answer.  Push policy is the case in point: two repositories permit pushing,
-so a hook blocking every push is wrong in both.
+the answer.  Push policy is the case in point: some repositories permit pushing,
+so a hook blocking every push is wrong in those.
 
 `C:\Users\garre\.claude\settings.json` is not under version control and has
 no deploy or sync check.  Anything placed there is invisible to review until
