@@ -71,8 +71,8 @@ Write ESCALATE on its own line.  Then state, in this order:
 - What the options are.
 - What each option would cost or risk, and which option is hardest to undo.
 
-Do not act on a choice.  A recommendation labeled as a recommendation is
-permitted.
+Do not act on a choice.  Give a recommendation, labeled as a recommendation,
+every time.
 
 ## Acceptance criteria
 
@@ -99,6 +99,8 @@ outside what was discussed in this session.
 
 Before asking me a question, search the project documents and earlier chats.  I
 may have answered it already.
+
+When I say I do not understand, reframe shorter rather than restating.
 
 ## Project state
 
