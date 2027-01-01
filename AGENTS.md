@@ -1,7 +1,8 @@
 # kgm-agent-rules
 
 The standing instruction file that Claude Code reads for every repository on this
-machine, and the templates for starting a new repository.  It holds nothing else.
+machine, the chat instruction file for claude.ai, and the templates for starting
+a new repository.  It holds nothing else.
 
 `standing-instructions.md` in this repository is the canonical copy.  The file at
 `C:\Users\garre\.claude\CLAUDE.md` is a deployed copy of it.  Claude Code reads
