@@ -11,6 +11,7 @@ gets reviewed.
 ## Structure
 
 - `standing-instructions.md` - the standing instructions.  Canonical.
+- `chat-instructions.md` - the claude.ai chat instruction field.  Canonical, no deploy target.
 - `CLAUDE.md` - this repository's own thin layer, which imports its `AGENTS.md`.
 - `templates/AGENTS.md.template` - starting point for a new repository's ground rules.
 - `templates/CLAUDE.md.template` - starting point for a new repository's thin layer.
